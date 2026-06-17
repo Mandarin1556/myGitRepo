@@ -2,4 +2,7 @@
 
 # this is our code
 
-print ("whatever")
+print ("whatever")  
+
+#this is a change to our code
+print("i love merging")
